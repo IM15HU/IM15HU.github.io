@@ -190,6 +190,20 @@ The revised platform is designed around aluminium extrusions, with acrylic sheet
 
 The electronics and data acquisition architecture are largely sorted. The remaining hardware integration includes installing the motor encoder and completing load-cell calibration.
 
+::: {#fig-fp_video}
+
+<video src="Step_sine_ramp_overlay.mp4" width="600" autoplay loop muted playsinline></video>
+
+Working of rig
+:::
+
+::: {#fig-fp_video}
+
+<video src="gearbox_climb.mp4" width="600" autoplay loop muted playsinline></video>
+
+characterization of gearbox backlash deadband
+:::
+
 ![Got a equation of Load-cell readings and Actual torque output](load_cell_cali_data.png){width=700}
 
 ![Plots for best fit line](load_cell_cali_graphs.jpeg){width=700}

@@ -18,7 +18,7 @@ about:
   links:
     - icon: file-earmark-person
       text: CV
-      href: assets/files/CV_suyash.pdf
+      href: assets/files/CV_s.pdf
     - icon: linkedin
       text: LinkedIn
       href: https://www.linkedin.com/in/suyash-prakash-582597246
@@ -32,7 +32,7 @@ listing:
   - id: projects
     contents: projects/index.yml
     template: _listings/card.ejs.md
-    fields: [title, description, categories, start-date, end-date, homepage, github, no-page-link, paper]
+    fields: [id, title, description, categories, start-date, end-date, homepage, github, no-page-link, paper]
     sort: false
     sort-ui: false
     filter-ui: false

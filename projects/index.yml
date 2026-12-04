@@ -2,10 +2,17 @@
 # The homepage listing (index.qmd) points its `contents:` at this file
 # instead of globbing projects/*/index.qmd, so re-ordering or hiding a
 # project is a one-line change here rather than touching dates.
-- path: equinox/index.qmd
-- path: motor-model/index.qmd
-- path: urc-2026/index.qmd
-- path: bicopter/index.qmd
-- path: cansat-2025/index.qmd
-- path: tether/index.qmd
-- path: torsion-rigidity/index.qmd
+- id: equinox
+  path: equinox/index.qmd
+- id: motor-model
+  path: motor-model/index.qmd
+- id: urc-2026
+  path: urc-2026/index.qmd
+- id: bicopter
+  path: bicopter/index.qmd
+- id: cansat-2025
+  path: cansat-2025/index.qmd
+- id: tether
+  path: tether/index.qmd
+- id: torsion-rigidity
+  path: torsion-rigidity/index.qmd

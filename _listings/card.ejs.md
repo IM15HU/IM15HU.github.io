@@ -17,7 +17,7 @@
 ```{=html}
 <div class="project-list">
 <% for (const item of items) { %>
-  <div class="project-item">
+  <div class="project-item" data-project-id="project-<%= item.id || item.path.replace(/[^a-z0-9]+/gi, '-') %>">
     <div class="project-item-head">
       <% if (!item['no-page-link']) { %>
       <a href="<%- item.path %>" class="project-item-title-link"><span class="project-item-title"><%= item.title %></span></a>
